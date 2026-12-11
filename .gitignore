@@ -1,0 +1,8 @@
+# Build outputs & generated local shortcuts (contain local absolute paths)
+dist/
+tests/bin/
+bin/
+obj/
+*.user
+*.suo
+.vs/
