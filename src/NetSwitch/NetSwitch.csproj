@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <LangVersion>5</LangVersion>
+    <ApplicationIcon>Assets\NetSwitch.ico</ApplicationIcon>
+    <ApplicationManifest>Assets\app.manifest</ApplicationManifest>
+    <AssemblyName>NetSwitch</AssemblyName>
+    <RootNamespace>NetSwitch</RootNamespace>
+    <Version>1.0.0</Version>
+    <Product>NetSwitch</Product>
+    <Description>Quick Wi-Fi and Wired Ethernet Toggle for Windows</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <None Update="config.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="Assets\NetSwitch.ico">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+</Project>

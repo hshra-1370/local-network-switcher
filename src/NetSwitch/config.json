@@ -1,0 +1,6 @@
+{
+  "WifiAdapterName": "Wi-Fi",
+  "EthernetAdapterName": "Ethernet",
+  "ToastDurationMs": 2600,
+  "ShowNotifications": true
+}
